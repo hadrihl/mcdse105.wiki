@@ -20,11 +20,11 @@
 
 | METHOD | Endpoint | Request Body | Response |
 | --- | --- | --- | --- |
-| PUT | /products/{id} | Product details (Product name, description, category, price per unit, and quantity) | Updated product details |
+| POST | /products/{id}/update | Product details (Product name, description, category, price per unit, and quantity) | Updated product details |
 
 # Delete Product
 
 | METHOD | Endpoint | Request Body | Response |
 | --- | --- | --- | --- |
-| DELETE | /products/{id} | NIL |  No content (successful deletion) |
+| POST | /products/{id}/delete | NIL |  No content (successful deletion) |
 
